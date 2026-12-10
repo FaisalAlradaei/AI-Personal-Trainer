@@ -1,0 +1,64 @@
+deploy feature_set=robust24  n_features=24  val subjects=[1, 8]
+
+1) UI-PRMD held-out reps through the app path (mean P(incorrect), [min..max], accuracy):
+  int8  m01 correct   n=20  P=0.24 [0.15..0.32]
+  int8  m01 incorrect n=20  P=0.75 [0.14..0.95]
+  int8  m03 correct   n=20  P=0.18 [0.13..0.87]
+  int8  m03 incorrect n=20  P=0.59 [0.13..0.89]
+  int8: form accuracy 0.82, exercise accuracy 1.00
+  float m01 correct   n=20  P=0.24 [0.15..0.32]
+  float m01 incorrect n=20  P=0.75 [0.14..0.95]
+  float m03 correct   n=20  P=0.18 [0.13..0.86]
+  float m03 incorrect n=20  P=0.59 [0.13..0.89]
+  float: form accuracy 0.82, exercise accuracy 1.00
+
+1b) Same reps cut like the live counter (start knee<145, end knee>155), and with standing frames added back:
+  full         n=70  m01 cor 0.24 | m01 inc 0.75 | m03 cor 0.18 | m03 inc 0.57 | acc 0.84
+  counter_cut  n=70  m01 cor 0.17 | m01 inc 0.61 | m03 cor 0.14 | m03 inc 0.47 | acc 0.80
+  cut_plus_pad n=70  m01 cor 0.24 | m01 inc 0.76 | m03 cor 0.18 | m03 inc 0.51 | acc 0.83
+
+2) Live webcam reps (P(incorrect) int8 / float, exercise):
+  20261209_192718/rep_001: frames= 15  int8 0.954 squat | float 0.953 squat
+  20261209_192718/rep_002: frames= 10  int8 0.955 squat | float 0.955 squat
+  20261209_192718/rep_003: frames= 12  int8 0.947 squat | float 0.947 squat
+  20261209_192718/rep_004: frames= 12  int8 0.931 squat | float 0.930 squat
+  20261209_192718/rep_005: frames= 11  int8 0.942 squat | float 0.941 squat
+  20261209_192718/rep_006: frames= 11  int8 0.955 squat | float 0.955 squat
+  20261209_192718/rep_007: frames= 20  int8 0.937 squat | float 0.938 squat
+  20261209_192718/rep_008: frames= 21  int8 0.953 squat | float 0.953 squat
+  20261209_192718/rep_009: frames= 21  int8 0.954 squat | float 0.954 squat
+  20261209_192718/rep_010: frames= 13  int8 0.954 squat | float 0.955 squat
+  20261209_192718/rep_011: frames= 13  int8 0.954 squat | float 0.955 squat
+  20261209_192718/rep_012: frames= 10  int8 0.954 squat | float 0.954 squat
+  20261209_192718/rep_013: frames= 12  int8 0.953 squat | float 0.954 squat
+  20261209_192718/rep_014: frames= 11  int8 0.954 squat | float 0.954 squat
+  20261209_192718/rep_015: frames= 10  int8 0.954 squat | float 0.954 squat
+  20261209_192718/rep_016: frames= 19  int8 0.952 squat | float 0.952 squat
+  20261210_205930/rep_001: frames= 20  int8 0.954 squat | float 0.954 squat
+  20261210_205930/rep_002: frames= 16  int8 0.954 squat | float 0.954 squat
+  20261210_205930/rep_003: frames= 15  int8 0.954 squat | float 0.953 squat
+  20261210_205930/rep_004: frames= 27  int8 0.954 squat | float 0.954 squat
+  20261210_205930/rep_005: frames= 15  int8 0.954 squat | float 0.954 squat
+  20261210_205930/rep_006: frames= 14  int8 0.954 squat | float 0.954 squat
+  20261210_205930/rep_007: frames= 72  int8 0.948 squat | float 0.948 squat
+  20261210_205930/rep_008: frames= 29  int8 0.956 squat | float 0.956 squat
+  20261210_210127/rep_001: frames= 23  int8 0.953 squat | float 0.954 squat
+  20261210_210127/rep_002: frames=101  int8 0.952 squat | float 0.952 squat
+  20261210_210127/rep_003: frames= 17  int8 0.951 squat | float 0.950 squat
+  20261210_210127/rep_004: frames= 14  int8 0.953 squat | float 0.953 squat
+  20261210_210127/rep_005: frames= 17  int8 0.953 squat | float 0.953 squat
+  20261210_210127/rep_006: frames= 25  int8 0.933 lunge | float 0.933 lunge
+  20261210_210127/rep_007: frames= 25  int8 0.952 squat | float 0.952 squat
+  20261210_210314/rep_001: frames= 12  int8 0.954 squat | float 0.954 squat
+  20261210_210314/rep_002: frames= 24  int8 0.951 squat | float 0.951 squat
+  20261210_210314/rep_003: frames= 21  int8 0.952 squat | float 0.952 squat
+  20261210_213137/rep_001: frames= 14  int8 0.954 squat | float 0.954 squat
+  20261210_213137/rep_002: frames= 17  int8 0.954 squat | float 0.954 squat
+  20261210_213137/rep_003: frames= 14  int8 0.955 squat | float 0.955 squat
+  20261210_213137/rep_004: frames= 18  int8 0.955 squat | float 0.954 squat
+  20261210_213137/rep_005: frames= 10  int8 0.951 squat | float 0.951 squat
+  20261210_213137/rep_006: frames= 12  int8 0.952 squat | float 0.951 squat
+  20261210_213137/rep_007: frames= 25  int8 0.954 squat | float 0.954 squat
+  20261210_213137/rep_008: frames= 21  int8 0.951 squat | float 0.951 squat
+  20261210_213137/rep_009: frames= 15  int8 0.954 squat | float 0.955 squat
+  20261210_213137/rep_010: frames= 14  int8 0.953 squat | float 0.954 squat

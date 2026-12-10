@@ -1,0 +1,34 @@
+# data, weights and checkpoints stay out of git (download instructions in README / data/README.md)
+data/raw/*
+data/processed/*
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+!data/processed/splits.json
+!data/processed/meta.csv
+data/webcam/
+models/*.pt
+models/*.pth
+models/*.task
+models/cv/
+models/deploy/*.pt
+models/deploy_v1_full52/
+results/experiment_logs/cv_ckpt/
+results/experiment_logs/deploy/
+experiment_outputs*.zip
+
+# personal webcam recordings (skeleton data of team members)
+results/live_debug/
+results/v1_full52/live_webcam_reps_faisal/
+
+# python / environment
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,20 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrr}
+\toprule
+Model & macro\_f1 & accuracy & params & size (MB) & MACs (M) & latency ms (IQR) & ms/rep @ batch 64 \\
+\midrule
+M1 LSTM & 71.3 $\pm$ 11.8 & 72.1 $\pm$ 11.6 & 63,683 & 0.259 & 3.75 & 0.90 (0.17) & 0.380 \\
+M1, frame order shuffled & 74.2 $\pm$ 8.2 & 74.7 $\pm$ 8.1 & 63,683 & 0.259 & 3.75 & 0.90 (0.17) & 0.380 \\
+M1, coordinates only & 69.7 $\pm$ 10.4 & 70.0 $\pm$ 10.3 & 59,587 & 0.242 & 3.50 & 0.89 (0.20) & 0.378 \\
+M2 LSTM + INT8 & 71.4 $\pm$ 11.7 & 72.1 $\pm$ 11.6 & 63,683 & 0.073 & 3.75 & 2.44 (1.63) & 0.288 \\
+M2, INT8 on Linear only & 71.2 $\pm$ 11.9 & 72.0 $\pm$ 11.6 & 63,683 & 0.260 & 3.75 & 1.03 (0.47) & 0.385 \\
+M1 + 50\% pruning & 70.0 $\pm$ 12.9 & 70.7 $\pm$ 12.7 & 63,683 & 0.259 & 3.75 & 0.91 (0.40) & 0.380 \\
+M1 + 50\% pruning + INT8 & 69.9 $\pm$ 13.5 & 70.5 $\pm$ 13.3 & 63,683 & 0.073 & 3.75 & 2.44 (1.62) & 0.290 \\
+Tiny TCN (extra) & 74.1 $\pm$ 8.7 & 74.5 $\pm$ 8.7 & 7,043 & 0.043 & 0.38 & 1.00 (0.16) & 0.142 \\
+\bottomrule
+\end{tabular}
+\caption{Ablations: temporal order, feature set, and efficiency technique.}
+\label{tab:ablation}
+\end{table*}

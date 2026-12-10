@@ -1,0 +1,3 @@
+movement_name,subjects,reps,correct,incorrect,median_frames,min_frames,max_frames
+deep_squat,10,200,100,100,82.0,56,179
+inline_lunge,10,200,100,100,79.5,53,150

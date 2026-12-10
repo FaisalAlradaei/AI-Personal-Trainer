@@ -1,0 +1,401 @@
+path,movement,movement_name,subject,episode,label,y_form,y_ex,n_frames
+Segmented Movements\Kinect\Positions\m01_s01_e01_positions.txt,1,deep_squat,1,1,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s01_e02_positions.txt,1,deep_squat,1,2,correct,0,0,70
+Segmented Movements\Kinect\Positions\m01_s01_e03_positions.txt,1,deep_squat,1,3,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s01_e04_positions.txt,1,deep_squat,1,4,correct,0,0,66
+Segmented Movements\Kinect\Positions\m01_s01_e05_positions.txt,1,deep_squat,1,5,correct,0,0,67
+Segmented Movements\Kinect\Positions\m01_s01_e06_positions.txt,1,deep_squat,1,6,correct,0,0,68
+Segmented Movements\Kinect\Positions\m01_s01_e07_positions.txt,1,deep_squat,1,7,correct,0,0,69
+Segmented Movements\Kinect\Positions\m01_s01_e08_positions.txt,1,deep_squat,1,8,correct,0,0,69
+Segmented Movements\Kinect\Positions\m01_s01_e09_positions.txt,1,deep_squat,1,9,correct,0,0,65
+Segmented Movements\Kinect\Positions\m01_s01_e10_positions.txt,1,deep_squat,1,10,correct,0,0,70
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e01_positions_inc.txt,1,deep_squat,1,1,incorrect,1,0,84
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e02_positions_inc.txt,1,deep_squat,1,2,incorrect,1,0,87
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e03_positions_inc.txt,1,deep_squat,1,3,incorrect,1,0,74
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e04_positions_inc.txt,1,deep_squat,1,4,incorrect,1,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e05_positions_inc.txt,1,deep_squat,1,5,incorrect,1,0,104
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e06_positions_inc.txt,1,deep_squat,1,6,incorrect,1,0,162
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e07_positions_inc.txt,1,deep_squat,1,7,incorrect,1,0,103
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e08_positions_inc.txt,1,deep_squat,1,8,incorrect,1,0,120
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e09_positions_inc.txt,1,deep_squat,1,9,incorrect,1,0,112
+Incorrect Segmented Movements\Kinect\Positions\m01_s01_e10_positions_inc.txt,1,deep_squat,1,10,incorrect,1,0,113
+Segmented Movements\Kinect\Positions\m01_s02_e01_positions.txt,1,deep_squat,2,1,correct,0,0,76
+Segmented Movements\Kinect\Positions\m01_s02_e02_positions.txt,1,deep_squat,2,2,correct,0,0,74
+Segmented Movements\Kinect\Positions\m01_s02_e03_positions.txt,1,deep_squat,2,3,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s02_e04_positions.txt,1,deep_squat,2,4,correct,0,0,79
+Segmented Movements\Kinect\Positions\m01_s02_e05_positions.txt,1,deep_squat,2,5,correct,0,0,74
+Segmented Movements\Kinect\Positions\m01_s02_e06_positions.txt,1,deep_squat,2,6,correct,0,0,71
+Segmented Movements\Kinect\Positions\m01_s02_e07_positions.txt,1,deep_squat,2,7,correct,0,0,75
+Segmented Movements\Kinect\Positions\m01_s02_e08_positions.txt,1,deep_squat,2,8,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s02_e09_positions.txt,1,deep_squat,2,9,correct,0,0,71
+Segmented Movements\Kinect\Positions\m01_s02_e10_positions.txt,1,deep_squat,2,10,correct,0,0,75
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e01_positions_inc.txt,1,deep_squat,2,1,incorrect,1,0,95
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e02_positions_inc.txt,1,deep_squat,2,2,incorrect,1,0,92
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e03_positions_inc.txt,1,deep_squat,2,3,incorrect,1,0,86
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e04_positions_inc.txt,1,deep_squat,2,4,incorrect,1,0,104
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e05_positions_inc.txt,1,deep_squat,2,5,incorrect,1,0,94
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e06_positions_inc.txt,1,deep_squat,2,6,incorrect,1,0,88
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e07_positions_inc.txt,1,deep_squat,2,7,incorrect,1,0,91
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e08_positions_inc.txt,1,deep_squat,2,8,incorrect,1,0,86
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e09_positions_inc.txt,1,deep_squat,2,9,incorrect,1,0,99
+Incorrect Segmented Movements\Kinect\Positions\m01_s02_e10_positions_inc.txt,1,deep_squat,2,10,incorrect,1,0,95
+Segmented Movements\Kinect\Positions\m01_s03_e01_positions.txt,1,deep_squat,3,1,correct,0,0,78
+Segmented Movements\Kinect\Positions\m01_s03_e02_positions.txt,1,deep_squat,3,2,correct,0,0,83
+Segmented Movements\Kinect\Positions\m01_s03_e03_positions.txt,1,deep_squat,3,3,correct,0,0,84
+Segmented Movements\Kinect\Positions\m01_s03_e04_positions.txt,1,deep_squat,3,4,correct,0,0,83
+Segmented Movements\Kinect\Positions\m01_s03_e05_positions.txt,1,deep_squat,3,5,correct,0,0,82
+Segmented Movements\Kinect\Positions\m01_s03_e06_positions.txt,1,deep_squat,3,6,correct,0,0,84
+Segmented Movements\Kinect\Positions\m01_s03_e07_positions.txt,1,deep_squat,3,7,correct,0,0,82
+Segmented Movements\Kinect\Positions\m01_s03_e08_positions.txt,1,deep_squat,3,8,correct,0,0,80
+Segmented Movements\Kinect\Positions\m01_s03_e09_positions.txt,1,deep_squat,3,9,correct,0,0,80
+Segmented Movements\Kinect\Positions\m01_s03_e10_positions.txt,1,deep_squat,3,10,correct,0,0,80
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e01_positions_inc.txt,1,deep_squat,3,1,incorrect,1,0,110
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e02_positions_inc.txt,1,deep_squat,3,2,incorrect,1,0,102
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e03_positions_inc.txt,1,deep_squat,3,3,incorrect,1,0,104
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e04_positions_inc.txt,1,deep_squat,3,4,incorrect,1,0,119
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e05_positions_inc.txt,1,deep_squat,3,5,incorrect,1,0,126
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e06_positions_inc.txt,1,deep_squat,3,6,incorrect,1,0,114
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e07_positions_inc.txt,1,deep_squat,3,7,incorrect,1,0,115
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e08_positions_inc.txt,1,deep_squat,3,8,incorrect,1,0,107
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e09_positions_inc.txt,1,deep_squat,3,9,incorrect,1,0,112
+Incorrect Segmented Movements\Kinect\Positions\m01_s03_e10_positions_inc.txt,1,deep_squat,3,10,incorrect,1,0,125
+Segmented Movements\Kinect\Positions\m01_s04_e01_positions.txt,1,deep_squat,4,1,correct,0,0,63
+Segmented Movements\Kinect\Positions\m01_s04_e02_positions.txt,1,deep_squat,4,2,correct,0,0,68
+Segmented Movements\Kinect\Positions\m01_s04_e03_positions.txt,1,deep_squat,4,3,correct,0,0,70
+Segmented Movements\Kinect\Positions\m01_s04_e04_positions.txt,1,deep_squat,4,4,correct,0,0,70
+Segmented Movements\Kinect\Positions\m01_s04_e05_positions.txt,1,deep_squat,4,5,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s04_e06_positions.txt,1,deep_squat,4,6,correct,0,0,69
+Segmented Movements\Kinect\Positions\m01_s04_e07_positions.txt,1,deep_squat,4,7,correct,0,0,68
+Segmented Movements\Kinect\Positions\m01_s04_e08_positions.txt,1,deep_squat,4,8,correct,0,0,69
+Segmented Movements\Kinect\Positions\m01_s04_e09_positions.txt,1,deep_squat,4,9,correct,0,0,68
+Segmented Movements\Kinect\Positions\m01_s04_e10_positions.txt,1,deep_squat,4,10,correct,0,0,70
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e01_positions_inc.txt,1,deep_squat,4,1,incorrect,1,0,74
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e02_positions_inc.txt,1,deep_squat,4,2,incorrect,1,0,89
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e03_positions_inc.txt,1,deep_squat,4,3,incorrect,1,0,74
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e04_positions_inc.txt,1,deep_squat,4,4,incorrect,1,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e05_positions_inc.txt,1,deep_squat,4,5,incorrect,1,0,125
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e06_positions_inc.txt,1,deep_squat,4,6,incorrect,1,0,92
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e07_positions_inc.txt,1,deep_squat,4,7,incorrect,1,0,77
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e08_positions_inc.txt,1,deep_squat,4,8,incorrect,1,0,94
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e09_positions_inc.txt,1,deep_squat,4,9,incorrect,1,0,179
+Incorrect Segmented Movements\Kinect\Positions\m01_s04_e10_positions_inc.txt,1,deep_squat,4,10,incorrect,1,0,70
+Segmented Movements\Kinect\Positions\m01_s05_e01_positions.txt,1,deep_squat,5,1,correct,0,0,103
+Segmented Movements\Kinect\Positions\m01_s05_e02_positions.txt,1,deep_squat,5,2,correct,0,0,99
+Segmented Movements\Kinect\Positions\m01_s05_e03_positions.txt,1,deep_squat,5,3,correct,0,0,92
+Segmented Movements\Kinect\Positions\m01_s05_e04_positions.txt,1,deep_squat,5,4,correct,0,0,88
+Segmented Movements\Kinect\Positions\m01_s05_e05_positions.txt,1,deep_squat,5,5,correct,0,0,88
+Segmented Movements\Kinect\Positions\m01_s05_e06_positions.txt,1,deep_squat,5,6,correct,0,0,84
+Segmented Movements\Kinect\Positions\m01_s05_e07_positions.txt,1,deep_squat,5,7,correct,0,0,86
+Segmented Movements\Kinect\Positions\m01_s05_e08_positions.txt,1,deep_squat,5,8,correct,0,0,81
+Segmented Movements\Kinect\Positions\m01_s05_e09_positions.txt,1,deep_squat,5,9,correct,0,0,83
+Segmented Movements\Kinect\Positions\m01_s05_e10_positions.txt,1,deep_squat,5,10,correct,0,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e01_positions_inc.txt,1,deep_squat,5,1,incorrect,1,0,84
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e02_positions_inc.txt,1,deep_squat,5,2,incorrect,1,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e03_positions_inc.txt,1,deep_squat,5,3,incorrect,1,0,82
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e04_positions_inc.txt,1,deep_squat,5,4,incorrect,1,0,91
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e05_positions_inc.txt,1,deep_squat,5,5,incorrect,1,0,104
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e06_positions_inc.txt,1,deep_squat,5,6,incorrect,1,0,95
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e07_positions_inc.txt,1,deep_squat,5,7,incorrect,1,0,92
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e08_positions_inc.txt,1,deep_squat,5,8,incorrect,1,0,98
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e09_positions_inc.txt,1,deep_squat,5,9,incorrect,1,0,88
+Incorrect Segmented Movements\Kinect\Positions\m01_s05_e10_positions_inc.txt,1,deep_squat,5,10,incorrect,1,0,95
+Segmented Movements\Kinect\Positions\m01_s06_e01_positions.txt,1,deep_squat,6,1,correct,0,0,78
+Segmented Movements\Kinect\Positions\m01_s06_e02_positions.txt,1,deep_squat,6,2,correct,0,0,80
+Segmented Movements\Kinect\Positions\m01_s06_e03_positions.txt,1,deep_squat,6,3,correct,0,0,86
+Segmented Movements\Kinect\Positions\m01_s06_e04_positions.txt,1,deep_squat,6,4,correct,0,0,87
+Segmented Movements\Kinect\Positions\m01_s06_e05_positions.txt,1,deep_squat,6,5,correct,0,0,93
+Segmented Movements\Kinect\Positions\m01_s06_e06_positions.txt,1,deep_squat,6,6,correct,0,0,88
+Segmented Movements\Kinect\Positions\m01_s06_e07_positions.txt,1,deep_squat,6,7,correct,0,0,88
+Segmented Movements\Kinect\Positions\m01_s06_e08_positions.txt,1,deep_squat,6,8,correct,0,0,79
+Segmented Movements\Kinect\Positions\m01_s06_e09_positions.txt,1,deep_squat,6,9,correct,0,0,82
+Segmented Movements\Kinect\Positions\m01_s06_e10_positions.txt,1,deep_squat,6,10,correct,0,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e01_positions_inc.txt,1,deep_squat,6,1,incorrect,1,0,100
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e02_positions_inc.txt,1,deep_squat,6,2,incorrect,1,0,79
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e03_positions_inc.txt,1,deep_squat,6,3,incorrect,1,0,78
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e04_positions_inc.txt,1,deep_squat,6,4,incorrect,1,0,66
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e05_positions_inc.txt,1,deep_squat,6,5,incorrect,1,0,92
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e06_positions_inc.txt,1,deep_squat,6,6,incorrect,1,0,106
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e07_positions_inc.txt,1,deep_squat,6,7,incorrect,1,0,82
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e08_positions_inc.txt,1,deep_squat,6,8,incorrect,1,0,88
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e09_positions_inc.txt,1,deep_squat,6,9,incorrect,1,0,87
+Incorrect Segmented Movements\Kinect\Positions\m01_s06_e10_positions_inc.txt,1,deep_squat,6,10,incorrect,1,0,90
+Segmented Movements\Kinect\Positions\m01_s07_e01_positions.txt,1,deep_squat,7,1,correct,0,0,135
+Segmented Movements\Kinect\Positions\m01_s07_e02_positions.txt,1,deep_squat,7,2,correct,0,0,123
+Segmented Movements\Kinect\Positions\m01_s07_e03_positions.txt,1,deep_squat,7,3,correct,0,0,116
+Segmented Movements\Kinect\Positions\m01_s07_e04_positions.txt,1,deep_squat,7,4,correct,0,0,113
+Segmented Movements\Kinect\Positions\m01_s07_e05_positions.txt,1,deep_squat,7,5,correct,0,0,114
+Segmented Movements\Kinect\Positions\m01_s07_e06_positions.txt,1,deep_squat,7,6,correct,0,0,119
+Segmented Movements\Kinect\Positions\m01_s07_e07_positions.txt,1,deep_squat,7,7,correct,0,0,113
+Segmented Movements\Kinect\Positions\m01_s07_e08_positions.txt,1,deep_squat,7,8,correct,0,0,114
+Segmented Movements\Kinect\Positions\m01_s07_e09_positions.txt,1,deep_squat,7,9,correct,0,0,111
+Segmented Movements\Kinect\Positions\m01_s07_e10_positions.txt,1,deep_squat,7,10,correct,0,0,104
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e01_positions_inc.txt,1,deep_squat,7,1,incorrect,1,0,69
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e02_positions_inc.txt,1,deep_squat,7,2,incorrect,1,0,74
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e03_positions_inc.txt,1,deep_squat,7,3,incorrect,1,0,71
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e04_positions_inc.txt,1,deep_squat,7,4,incorrect,1,0,66
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e05_positions_inc.txt,1,deep_squat,7,5,incorrect,1,0,80
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e06_positions_inc.txt,1,deep_squat,7,6,incorrect,1,0,87
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e07_positions_inc.txt,1,deep_squat,7,7,incorrect,1,0,80
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e08_positions_inc.txt,1,deep_squat,7,8,incorrect,1,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e09_positions_inc.txt,1,deep_squat,7,9,incorrect,1,0,82
+Incorrect Segmented Movements\Kinect\Positions\m01_s07_e10_positions_inc.txt,1,deep_squat,7,10,incorrect,1,0,90
+Segmented Movements\Kinect\Positions\m01_s08_e01_positions.txt,1,deep_squat,8,1,correct,0,0,75
+Segmented Movements\Kinect\Positions\m01_s08_e02_positions.txt,1,deep_squat,8,2,correct,0,0,71
+Segmented Movements\Kinect\Positions\m01_s08_e03_positions.txt,1,deep_squat,8,3,correct,0,0,72
+Segmented Movements\Kinect\Positions\m01_s08_e04_positions.txt,1,deep_squat,8,4,correct,0,0,71
+Segmented Movements\Kinect\Positions\m01_s08_e05_positions.txt,1,deep_squat,8,5,correct,0,0,72
+Segmented Movements\Kinect\Positions\m01_s08_e06_positions.txt,1,deep_squat,8,6,correct,0,0,74
+Segmented Movements\Kinect\Positions\m01_s08_e07_positions.txt,1,deep_squat,8,7,correct,0,0,72
+Segmented Movements\Kinect\Positions\m01_s08_e08_positions.txt,1,deep_squat,8,8,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s08_e09_positions.txt,1,deep_squat,8,9,correct,0,0,71
+Segmented Movements\Kinect\Positions\m01_s08_e10_positions.txt,1,deep_squat,8,10,correct,0,0,75
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e01_positions_inc.txt,1,deep_squat,8,1,incorrect,1,0,75
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e02_positions_inc.txt,1,deep_squat,8,2,incorrect,1,0,58
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e03_positions_inc.txt,1,deep_squat,8,3,incorrect,1,0,71
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e04_positions_inc.txt,1,deep_squat,8,4,incorrect,1,0,68
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e05_positions_inc.txt,1,deep_squat,8,5,incorrect,1,0,62
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e06_positions_inc.txt,1,deep_squat,8,6,incorrect,1,0,56
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e07_positions_inc.txt,1,deep_squat,8,7,incorrect,1,0,64
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e08_positions_inc.txt,1,deep_squat,8,8,incorrect,1,0,81
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e09_positions_inc.txt,1,deep_squat,8,9,incorrect,1,0,73
+Incorrect Segmented Movements\Kinect\Positions\m01_s08_e10_positions_inc.txt,1,deep_squat,8,10,incorrect,1,0,75
+Segmented Movements\Kinect\Positions\m01_s09_e01_positions.txt,1,deep_squat,9,1,correct,0,0,104
+Segmented Movements\Kinect\Positions\m01_s09_e02_positions.txt,1,deep_squat,9,2,correct,0,0,91
+Segmented Movements\Kinect\Positions\m01_s09_e03_positions.txt,1,deep_squat,9,3,correct,0,0,86
+Segmented Movements\Kinect\Positions\m01_s09_e04_positions.txt,1,deep_squat,9,4,correct,0,0,85
+Segmented Movements\Kinect\Positions\m01_s09_e05_positions.txt,1,deep_squat,9,5,correct,0,0,86
+Segmented Movements\Kinect\Positions\m01_s09_e06_positions.txt,1,deep_squat,9,6,correct,0,0,82
+Segmented Movements\Kinect\Positions\m01_s09_e07_positions.txt,1,deep_squat,9,7,correct,0,0,89
+Segmented Movements\Kinect\Positions\m01_s09_e08_positions.txt,1,deep_squat,9,8,correct,0,0,90
+Segmented Movements\Kinect\Positions\m01_s09_e09_positions.txt,1,deep_squat,9,9,correct,0,0,89
+Segmented Movements\Kinect\Positions\m01_s09_e10_positions.txt,1,deep_squat,9,10,correct,0,0,85
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e01_positions_inc.txt,1,deep_squat,9,1,incorrect,1,0,81
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e02_positions_inc.txt,1,deep_squat,9,2,incorrect,1,0,75
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e03_positions_inc.txt,1,deep_squat,9,3,incorrect,1,0,87
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e04_positions_inc.txt,1,deep_squat,9,4,incorrect,1,0,86
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e05_positions_inc.txt,1,deep_squat,9,5,incorrect,1,0,58
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e06_positions_inc.txt,1,deep_squat,9,6,incorrect,1,0,86
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e07_positions_inc.txt,1,deep_squat,9,7,incorrect,1,0,70
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e08_positions_inc.txt,1,deep_squat,9,8,incorrect,1,0,88
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e09_positions_inc.txt,1,deep_squat,9,9,incorrect,1,0,71
+Incorrect Segmented Movements\Kinect\Positions\m01_s09_e10_positions_inc.txt,1,deep_squat,9,10,incorrect,1,0,71
+Segmented Movements\Kinect\Positions\m01_s10_e01_positions.txt,1,deep_squat,10,1,correct,0,0,77
+Segmented Movements\Kinect\Positions\m01_s10_e02_positions.txt,1,deep_squat,10,2,correct,0,0,75
+Segmented Movements\Kinect\Positions\m01_s10_e03_positions.txt,1,deep_squat,10,3,correct,0,0,70
+Segmented Movements\Kinect\Positions\m01_s10_e04_positions.txt,1,deep_squat,10,4,correct,0,0,73
+Segmented Movements\Kinect\Positions\m01_s10_e05_positions.txt,1,deep_squat,10,5,correct,0,0,75
+Segmented Movements\Kinect\Positions\m01_s10_e06_positions.txt,1,deep_squat,10,6,correct,0,0,77
+Segmented Movements\Kinect\Positions\m01_s10_e07_positions.txt,1,deep_squat,10,7,correct,0,0,76
+Segmented Movements\Kinect\Positions\m01_s10_e08_positions.txt,1,deep_squat,10,8,correct,0,0,77
+Segmented Movements\Kinect\Positions\m01_s10_e09_positions.txt,1,deep_squat,10,9,correct,0,0,78
+Segmented Movements\Kinect\Positions\m01_s10_e10_positions.txt,1,deep_squat,10,10,correct,0,0,75
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e01_positions_inc.txt,1,deep_squat,10,1,incorrect,1,0,71
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e02_positions_inc.txt,1,deep_squat,10,2,incorrect,1,0,64
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e03_positions_inc.txt,1,deep_squat,10,3,incorrect,1,0,68
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e04_positions_inc.txt,1,deep_squat,10,4,incorrect,1,0,63
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e05_positions_inc.txt,1,deep_squat,10,5,incorrect,1,0,69
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e06_positions_inc.txt,1,deep_squat,10,6,incorrect,1,0,66
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e07_positions_inc.txt,1,deep_squat,10,7,incorrect,1,0,71
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e08_positions_inc.txt,1,deep_squat,10,8,incorrect,1,0,61
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e09_positions_inc.txt,1,deep_squat,10,9,incorrect,1,0,68
+Incorrect Segmented Movements\Kinect\Positions\m01_s10_e10_positions_inc.txt,1,deep_squat,10,10,incorrect,1,0,65
+Segmented Movements\Kinect\Positions\m03_s01_e01_positions.txt,3,inline_lunge,1,1,correct,0,1,56
+Segmented Movements\Kinect\Positions\m03_s01_e02_positions.txt,3,inline_lunge,1,2,correct,0,1,61
+Segmented Movements\Kinect\Positions\m03_s01_e03_positions.txt,3,inline_lunge,1,3,correct,0,1,61
+Segmented Movements\Kinect\Positions\m03_s01_e04_positions.txt,3,inline_lunge,1,4,correct,0,1,60
+Segmented Movements\Kinect\Positions\m03_s01_e05_positions.txt,3,inline_lunge,1,5,correct,0,1,58
+Segmented Movements\Kinect\Positions\m03_s01_e06_positions.txt,3,inline_lunge,1,6,correct,0,1,60
+Segmented Movements\Kinect\Positions\m03_s01_e07_positions.txt,3,inline_lunge,1,7,correct,0,1,83
+Segmented Movements\Kinect\Positions\m03_s01_e08_positions.txt,3,inline_lunge,1,8,correct,0,1,87
+Segmented Movements\Kinect\Positions\m03_s01_e09_positions.txt,3,inline_lunge,1,9,correct,0,1,64
+Segmented Movements\Kinect\Positions\m03_s01_e10_positions.txt,3,inline_lunge,1,10,correct,0,1,60
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e01_positions_inc.txt,3,inline_lunge,1,1,incorrect,1,1,60
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e02_positions_inc.txt,3,inline_lunge,1,2,incorrect,1,1,68
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e03_positions_inc.txt,3,inline_lunge,1,3,incorrect,1,1,77
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e04_positions_inc.txt,3,inline_lunge,1,4,incorrect,1,1,80
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e05_positions_inc.txt,3,inline_lunge,1,5,incorrect,1,1,88
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e06_positions_inc.txt,3,inline_lunge,1,6,incorrect,1,1,93
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e07_positions_inc.txt,3,inline_lunge,1,7,incorrect,1,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e08_positions_inc.txt,3,inline_lunge,1,8,incorrect,1,1,100
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e09_positions_inc.txt,3,inline_lunge,1,9,incorrect,1,1,98
+Incorrect Segmented Movements\Kinect\Positions\m03_s01_e10_positions_inc.txt,3,inline_lunge,1,10,incorrect,1,1,90
+Segmented Movements\Kinect\Positions\m03_s02_e01_positions.txt,3,inline_lunge,2,1,correct,0,1,73
+Segmented Movements\Kinect\Positions\m03_s02_e02_positions.txt,3,inline_lunge,2,2,correct,0,1,101
+Segmented Movements\Kinect\Positions\m03_s02_e03_positions.txt,3,inline_lunge,2,3,correct,0,1,91
+Segmented Movements\Kinect\Positions\m03_s02_e04_positions.txt,3,inline_lunge,2,4,correct,0,1,73
+Segmented Movements\Kinect\Positions\m03_s02_e05_positions.txt,3,inline_lunge,2,5,correct,0,1,78
+Segmented Movements\Kinect\Positions\m03_s02_e06_positions.txt,3,inline_lunge,2,6,correct,0,1,73
+Segmented Movements\Kinect\Positions\m03_s02_e07_positions.txt,3,inline_lunge,2,7,correct,0,1,75
+Segmented Movements\Kinect\Positions\m03_s02_e08_positions.txt,3,inline_lunge,2,8,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s02_e09_positions.txt,3,inline_lunge,2,9,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s02_e10_positions.txt,3,inline_lunge,2,10,correct,0,1,80
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e01_positions_inc.txt,3,inline_lunge,2,1,incorrect,1,1,71
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e02_positions_inc.txt,3,inline_lunge,2,2,incorrect,1,1,81
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e03_positions_inc.txt,3,inline_lunge,2,3,incorrect,1,1,81
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e04_positions_inc.txt,3,inline_lunge,2,4,incorrect,1,1,82
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e05_positions_inc.txt,3,inline_lunge,2,5,incorrect,1,1,85
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e06_positions_inc.txt,3,inline_lunge,2,6,incorrect,1,1,85
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e07_positions_inc.txt,3,inline_lunge,2,7,incorrect,1,1,83
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e08_positions_inc.txt,3,inline_lunge,2,8,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e09_positions_inc.txt,3,inline_lunge,2,9,incorrect,1,1,104
+Incorrect Segmented Movements\Kinect\Positions\m03_s02_e10_positions_inc.txt,3,inline_lunge,2,10,incorrect,1,1,61
+Segmented Movements\Kinect\Positions\m03_s03_e01_positions.txt,3,inline_lunge,3,1,correct,0,1,68
+Segmented Movements\Kinect\Positions\m03_s03_e02_positions.txt,3,inline_lunge,3,2,correct,0,1,70
+Segmented Movements\Kinect\Positions\m03_s03_e03_positions.txt,3,inline_lunge,3,3,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s03_e04_positions.txt,3,inline_lunge,3,4,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s03_e05_positions.txt,3,inline_lunge,3,5,correct,0,1,78
+Segmented Movements\Kinect\Positions\m03_s03_e06_positions.txt,3,inline_lunge,3,6,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s03_e07_positions.txt,3,inline_lunge,3,7,correct,0,1,79
+Segmented Movements\Kinect\Positions\m03_s03_e08_positions.txt,3,inline_lunge,3,8,correct,0,1,82
+Segmented Movements\Kinect\Positions\m03_s03_e09_positions.txt,3,inline_lunge,3,9,correct,0,1,79
+Segmented Movements\Kinect\Positions\m03_s03_e10_positions.txt,3,inline_lunge,3,10,correct,0,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e01_positions_inc.txt,3,inline_lunge,3,1,incorrect,1,1,100
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e02_positions_inc.txt,3,inline_lunge,3,2,incorrect,1,1,116
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e03_positions_inc.txt,3,inline_lunge,3,3,incorrect,1,1,149
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e04_positions_inc.txt,3,inline_lunge,3,4,incorrect,1,1,127
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e05_positions_inc.txt,3,inline_lunge,3,5,incorrect,1,1,131
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e06_positions_inc.txt,3,inline_lunge,3,6,incorrect,1,1,146
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e07_positions_inc.txt,3,inline_lunge,3,7,incorrect,1,1,121
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e08_positions_inc.txt,3,inline_lunge,3,8,incorrect,1,1,132
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e09_positions_inc.txt,3,inline_lunge,3,9,incorrect,1,1,116
+Incorrect Segmented Movements\Kinect\Positions\m03_s03_e10_positions_inc.txt,3,inline_lunge,3,10,incorrect,1,1,150
+Segmented Movements\Kinect\Positions\m03_s04_e01_positions.txt,3,inline_lunge,4,1,correct,0,1,64
+Segmented Movements\Kinect\Positions\m03_s04_e02_positions.txt,3,inline_lunge,4,2,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s04_e03_positions.txt,3,inline_lunge,4,3,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s04_e04_positions.txt,3,inline_lunge,4,4,correct,0,1,72
+Segmented Movements\Kinect\Positions\m03_s04_e05_positions.txt,3,inline_lunge,4,5,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s04_e06_positions.txt,3,inline_lunge,4,6,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s04_e07_positions.txt,3,inline_lunge,4,7,correct,0,1,72
+Segmented Movements\Kinect\Positions\m03_s04_e08_positions.txt,3,inline_lunge,4,8,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s04_e09_positions.txt,3,inline_lunge,4,9,correct,0,1,72
+Segmented Movements\Kinect\Positions\m03_s04_e10_positions.txt,3,inline_lunge,4,10,correct,0,1,70
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e01_positions_inc.txt,3,inline_lunge,4,1,incorrect,1,1,53
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e02_positions_inc.txt,3,inline_lunge,4,2,incorrect,1,1,69
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e03_positions_inc.txt,3,inline_lunge,4,3,incorrect,1,1,68
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e04_positions_inc.txt,3,inline_lunge,4,4,incorrect,1,1,70
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e05_positions_inc.txt,3,inline_lunge,4,5,incorrect,1,1,84
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e06_positions_inc.txt,3,inline_lunge,4,6,incorrect,1,1,94
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e07_positions_inc.txt,3,inline_lunge,4,7,incorrect,1,1,94
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e08_positions_inc.txt,3,inline_lunge,4,8,incorrect,1,1,82
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e09_positions_inc.txt,3,inline_lunge,4,9,incorrect,1,1,87
+Incorrect Segmented Movements\Kinect\Positions\m03_s04_e10_positions_inc.txt,3,inline_lunge,4,10,incorrect,1,1,90
+Segmented Movements\Kinect\Positions\m03_s05_e01_positions.txt,3,inline_lunge,5,1,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s05_e02_positions.txt,3,inline_lunge,5,2,correct,0,1,81
+Segmented Movements\Kinect\Positions\m03_s05_e03_positions.txt,3,inline_lunge,5,3,correct,0,1,82
+Segmented Movements\Kinect\Positions\m03_s05_e04_positions.txt,3,inline_lunge,5,4,correct,0,1,88
+Segmented Movements\Kinect\Positions\m03_s05_e05_positions.txt,3,inline_lunge,5,5,correct,0,1,83
+Segmented Movements\Kinect\Positions\m03_s05_e06_positions.txt,3,inline_lunge,5,6,correct,0,1,82
+Segmented Movements\Kinect\Positions\m03_s05_e07_positions.txt,3,inline_lunge,5,7,correct,0,1,77
+Segmented Movements\Kinect\Positions\m03_s05_e08_positions.txt,3,inline_lunge,5,8,correct,0,1,83
+Segmented Movements\Kinect\Positions\m03_s05_e09_positions.txt,3,inline_lunge,5,9,correct,0,1,84
+Segmented Movements\Kinect\Positions\m03_s05_e10_positions.txt,3,inline_lunge,5,10,correct,0,1,88
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e01_positions_inc.txt,3,inline_lunge,5,1,incorrect,1,1,75
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e02_positions_inc.txt,3,inline_lunge,5,2,incorrect,1,1,84
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e03_positions_inc.txt,3,inline_lunge,5,3,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e04_positions_inc.txt,3,inline_lunge,5,4,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e05_positions_inc.txt,3,inline_lunge,5,5,incorrect,1,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e06_positions_inc.txt,3,inline_lunge,5,6,incorrect,1,1,101
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e07_positions_inc.txt,3,inline_lunge,5,7,incorrect,1,1,97
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e08_positions_inc.txt,3,inline_lunge,5,8,incorrect,1,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e09_positions_inc.txt,3,inline_lunge,5,9,incorrect,1,1,81
+Incorrect Segmented Movements\Kinect\Positions\m03_s05_e10_positions_inc.txt,3,inline_lunge,5,10,incorrect,1,1,100
+Segmented Movements\Kinect\Positions\m03_s06_e01_positions.txt,3,inline_lunge,6,1,correct,0,1,60
+Segmented Movements\Kinect\Positions\m03_s06_e02_positions.txt,3,inline_lunge,6,2,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s06_e03_positions.txt,3,inline_lunge,6,3,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s06_e04_positions.txt,3,inline_lunge,6,4,correct,0,1,72
+Segmented Movements\Kinect\Positions\m03_s06_e05_positions.txt,3,inline_lunge,6,5,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s06_e06_positions.txt,3,inline_lunge,6,6,correct,0,1,66
+Segmented Movements\Kinect\Positions\m03_s06_e07_positions.txt,3,inline_lunge,6,7,correct,0,1,68
+Segmented Movements\Kinect\Positions\m03_s06_e08_positions.txt,3,inline_lunge,6,8,correct,0,1,68
+Segmented Movements\Kinect\Positions\m03_s06_e09_positions.txt,3,inline_lunge,6,9,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s06_e10_positions.txt,3,inline_lunge,6,10,correct,0,1,77
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e01_positions_inc.txt,3,inline_lunge,6,1,incorrect,1,1,97
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e02_positions_inc.txt,3,inline_lunge,6,2,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e03_positions_inc.txt,3,inline_lunge,6,3,incorrect,1,1,89
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e04_positions_inc.txt,3,inline_lunge,6,4,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e05_positions_inc.txt,3,inline_lunge,6,5,incorrect,1,1,99
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e06_positions_inc.txt,3,inline_lunge,6,6,incorrect,1,1,89
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e07_positions_inc.txt,3,inline_lunge,6,7,incorrect,1,1,82
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e08_positions_inc.txt,3,inline_lunge,6,8,incorrect,1,1,72
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e09_positions_inc.txt,3,inline_lunge,6,9,incorrect,1,1,73
+Incorrect Segmented Movements\Kinect\Positions\m03_s06_e10_positions_inc.txt,3,inline_lunge,6,10,incorrect,1,1,81
+Segmented Movements\Kinect\Positions\m03_s07_e01_positions.txt,3,inline_lunge,7,1,correct,0,1,120
+Segmented Movements\Kinect\Positions\m03_s07_e02_positions.txt,3,inline_lunge,7,2,correct,0,1,130
+Segmented Movements\Kinect\Positions\m03_s07_e03_positions.txt,3,inline_lunge,7,3,correct,0,1,136
+Segmented Movements\Kinect\Positions\m03_s07_e04_positions.txt,3,inline_lunge,7,4,correct,0,1,126
+Segmented Movements\Kinect\Positions\m03_s07_e05_positions.txt,3,inline_lunge,7,5,correct,0,1,129
+Segmented Movements\Kinect\Positions\m03_s07_e06_positions.txt,3,inline_lunge,7,6,correct,0,1,117
+Segmented Movements\Kinect\Positions\m03_s07_e07_positions.txt,3,inline_lunge,7,7,correct,0,1,121
+Segmented Movements\Kinect\Positions\m03_s07_e08_positions.txt,3,inline_lunge,7,8,correct,0,1,123
+Segmented Movements\Kinect\Positions\m03_s07_e09_positions.txt,3,inline_lunge,7,9,correct,0,1,118
+Segmented Movements\Kinect\Positions\m03_s07_e10_positions.txt,3,inline_lunge,7,10,correct,0,1,123
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e01_positions_inc.txt,3,inline_lunge,7,1,incorrect,1,1,72
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e02_positions_inc.txt,3,inline_lunge,7,2,incorrect,1,1,77
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e03_positions_inc.txt,3,inline_lunge,7,3,incorrect,1,1,78
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e04_positions_inc.txt,3,inline_lunge,7,4,incorrect,1,1,89
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e05_positions_inc.txt,3,inline_lunge,7,5,incorrect,1,1,104
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e06_positions_inc.txt,3,inline_lunge,7,6,incorrect,1,1,103
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e07_positions_inc.txt,3,inline_lunge,7,7,incorrect,1,1,97
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e08_positions_inc.txt,3,inline_lunge,7,8,incorrect,1,1,100
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e09_positions_inc.txt,3,inline_lunge,7,9,incorrect,1,1,103
+Incorrect Segmented Movements\Kinect\Positions\m03_s07_e10_positions_inc.txt,3,inline_lunge,7,10,incorrect,1,1,91
+Segmented Movements\Kinect\Positions\m03_s08_e01_positions.txt,3,inline_lunge,8,1,correct,0,1,67
+Segmented Movements\Kinect\Positions\m03_s08_e02_positions.txt,3,inline_lunge,8,2,correct,0,1,75
+Segmented Movements\Kinect\Positions\m03_s08_e03_positions.txt,3,inline_lunge,8,3,correct,0,1,74
+Segmented Movements\Kinect\Positions\m03_s08_e04_positions.txt,3,inline_lunge,8,4,correct,0,1,78
+Segmented Movements\Kinect\Positions\m03_s08_e05_positions.txt,3,inline_lunge,8,5,correct,0,1,75
+Segmented Movements\Kinect\Positions\m03_s08_e06_positions.txt,3,inline_lunge,8,6,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s08_e07_positions.txt,3,inline_lunge,8,7,correct,0,1,74
+Segmented Movements\Kinect\Positions\m03_s08_e08_positions.txt,3,inline_lunge,8,8,correct,0,1,76
+Segmented Movements\Kinect\Positions\m03_s08_e09_positions.txt,3,inline_lunge,8,9,correct,0,1,73
+Segmented Movements\Kinect\Positions\m03_s08_e10_positions.txt,3,inline_lunge,8,10,correct,0,1,80
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e01_positions_inc.txt,3,inline_lunge,8,1,incorrect,1,1,63
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e02_positions_inc.txt,3,inline_lunge,8,2,incorrect,1,1,60
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e03_positions_inc.txt,3,inline_lunge,8,3,incorrect,1,1,87
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e04_positions_inc.txt,3,inline_lunge,8,4,incorrect,1,1,69
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e05_positions_inc.txt,3,inline_lunge,8,5,incorrect,1,1,58
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e06_positions_inc.txt,3,inline_lunge,8,6,incorrect,1,1,58
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e07_positions_inc.txt,3,inline_lunge,8,7,incorrect,1,1,65
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e08_positions_inc.txt,3,inline_lunge,8,8,incorrect,1,1,84
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e09_positions_inc.txt,3,inline_lunge,8,9,incorrect,1,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s08_e10_positions_inc.txt,3,inline_lunge,8,10,incorrect,1,1,122
+Segmented Movements\Kinect\Positions\m03_s09_e01_positions.txt,3,inline_lunge,9,1,correct,0,1,90
+Segmented Movements\Kinect\Positions\m03_s09_e02_positions.txt,3,inline_lunge,9,2,correct,0,1,88
+Segmented Movements\Kinect\Positions\m03_s09_e03_positions.txt,3,inline_lunge,9,3,correct,0,1,92
+Segmented Movements\Kinect\Positions\m03_s09_e04_positions.txt,3,inline_lunge,9,4,correct,0,1,90
+Segmented Movements\Kinect\Positions\m03_s09_e05_positions.txt,3,inline_lunge,9,5,correct,0,1,90
+Segmented Movements\Kinect\Positions\m03_s09_e06_positions.txt,3,inline_lunge,9,6,correct,0,1,86
+Segmented Movements\Kinect\Positions\m03_s09_e07_positions.txt,3,inline_lunge,9,7,correct,0,1,83
+Segmented Movements\Kinect\Positions\m03_s09_e08_positions.txt,3,inline_lunge,9,8,correct,0,1,84
+Segmented Movements\Kinect\Positions\m03_s09_e09_positions.txt,3,inline_lunge,9,9,correct,0,1,84
+Segmented Movements\Kinect\Positions\m03_s09_e10_positions.txt,3,inline_lunge,9,10,correct,0,1,90
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e01_positions_inc.txt,3,inline_lunge,9,1,incorrect,1,1,65
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e02_positions_inc.txt,3,inline_lunge,9,2,incorrect,1,1,60
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e03_positions_inc.txt,3,inline_lunge,9,3,incorrect,1,1,62
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e04_positions_inc.txt,3,inline_lunge,9,4,incorrect,1,1,86
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e05_positions_inc.txt,3,inline_lunge,9,5,incorrect,1,1,83
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e06_positions_inc.txt,3,inline_lunge,9,6,incorrect,1,1,72
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e07_positions_inc.txt,3,inline_lunge,9,7,incorrect,1,1,69
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e08_positions_inc.txt,3,inline_lunge,9,8,incorrect,1,1,72
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e09_positions_inc.txt,3,inline_lunge,9,9,incorrect,1,1,70
+Incorrect Segmented Movements\Kinect\Positions\m03_s09_e10_positions_inc.txt,3,inline_lunge,9,10,incorrect,1,1,70
+Segmented Movements\Kinect\Positions\m03_s10_e01_positions.txt,3,inline_lunge,10,1,correct,0,1,85
+Segmented Movements\Kinect\Positions\m03_s10_e02_positions.txt,3,inline_lunge,10,2,correct,0,1,81
+Segmented Movements\Kinect\Positions\m03_s10_e03_positions.txt,3,inline_lunge,10,3,correct,0,1,75
+Segmented Movements\Kinect\Positions\m03_s10_e04_positions.txt,3,inline_lunge,10,4,correct,0,1,74
+Segmented Movements\Kinect\Positions\m03_s10_e05_positions.txt,3,inline_lunge,10,5,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s10_e06_positions.txt,3,inline_lunge,10,6,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s10_e07_positions.txt,3,inline_lunge,10,7,correct,0,1,71
+Segmented Movements\Kinect\Positions\m03_s10_e08_positions.txt,3,inline_lunge,10,8,correct,0,1,69
+Segmented Movements\Kinect\Positions\m03_s10_e09_positions.txt,3,inline_lunge,10,9,correct,0,1,68
+Segmented Movements\Kinect\Positions\m03_s10_e10_positions.txt,3,inline_lunge,10,10,correct,0,1,70
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e01_positions_inc.txt,3,inline_lunge,10,1,incorrect,1,1,72
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e02_positions_inc.txt,3,inline_lunge,10,2,incorrect,1,1,71
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e03_positions_inc.txt,3,inline_lunge,10,3,incorrect,1,1,76
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e04_positions_inc.txt,3,inline_lunge,10,4,incorrect,1,1,73
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e05_positions_inc.txt,3,inline_lunge,10,5,incorrect,1,1,79
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e06_positions_inc.txt,3,inline_lunge,10,6,incorrect,1,1,69
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e07_positions_inc.txt,3,inline_lunge,10,7,incorrect,1,1,73
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e08_positions_inc.txt,3,inline_lunge,10,8,incorrect,1,1,69
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e09_positions_inc.txt,3,inline_lunge,10,9,incorrect,1,1,73
+Incorrect Segmented Movements\Kinect\Positions\m03_s10_e10_positions_inc.txt,3,inline_lunge,10,10,incorrect,1,1,80

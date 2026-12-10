@@ -1,0 +1,9 @@
+feet_drift_cm,head_above_waist_cm,file_cols_to_axes,rotation_product,transpose
+2.65,67.6,xyz,zxy,False
+6.32,67.6,zyx,yzx,True
+7.18,67.5,zyx,yzx,False
+8.22,67.5,xyz,zxy,True
+8.56,67.5,xzy,zxy,False
+8.88,67.5,zxy,yzx,True
+10.28,72.9,yxz,xyz,True
+10.44,72.9,yzx,xyz,False

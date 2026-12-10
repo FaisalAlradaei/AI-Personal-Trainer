@@ -1,0 +1,14 @@
+{
+  "m0": {
+    "hidden": 64,
+    "dropout": 0.4
+  },
+  "m1": {
+    "hidden": 64,
+    "dropout": 0.4
+  },
+  "tcn": {
+    "channels": 16,
+    "dropout": 0.2
+  }
+}

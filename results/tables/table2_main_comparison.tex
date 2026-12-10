@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Model & accuracy & precision & recall & macro\_f1 & exercise\_acc & params & size (MB) & MACs (M) & latency ms (IQR) & ms/rep @ batch 64 \\
+\midrule
+M0 MLP (frame) & 74.7 $\pm$ 9.4 & 78.4 $\pm$ 11.0 & 74.7 $\pm$ 9.4 & 73.9 $\pm$ 9.5 & 99.8 $\pm$ 0.4 & 5,955 & 0.027 & 0.35 & 0.10 (0.00) & 0.018 \\
+M1 LSTM & 69.8 $\pm$ 7.4 & 73.2 $\pm$ 8.7 & 69.8 $\pm$ 7.4 & 68.6 $\pm$ 8.1 & 99.4 $\pm$ 0.8 & 56,515 & 0.230 & 3.32 & 0.55 (0.03) & 0.152 \\
+M2 LSTM + INT8 & 69.8 $\pm$ 7.7 & 73.2 $\pm$ 9.0 & 69.8 $\pm$ 7.7 & 68.6 $\pm$ 8.4 & 99.3 $\pm$ 0.9 & 56,515 & 0.066 & 3.32 & 5.02 (0.12) & 0.249 \\
+\bottomrule
+\end{tabular}
+\caption{Form classification (mean $\pm$ std over 5 subject-grouped folds $\times$ 3 seeds, %) and cost per repetition (batch 1, CPU, 1 thread).}
+\label{tab:main}
+\end{table*}

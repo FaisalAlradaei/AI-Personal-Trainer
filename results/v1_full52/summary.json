@@ -1,0 +1,238 @@
+{
+  "hardware": {
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "python": "3.13.18",
+    "torch": "2.14.1+cpu",
+    "quant_engine": "x86",
+    "latency_threads": 1
+  },
+  "selected_configs": {
+    "m0": {
+      "hidden": 64,
+      "dropout": 0.2
+    },
+    "m1": {
+      "hidden": 64,
+      "dropout": 0.2
+    },
+    "tcn": {
+      "channels": 32,
+      "dropout": 0.2
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "claim": "M1 (LSTM) improves form macro-F1 over M0 (MLP) by >= 5 points",
+      "mean_gain_points": -1.6614651095685162,
+      "wilcoxon_p_one_sided": 0.737762451171875,
+      "n_pairs": 15,
+      "supported": false
+    },
+    "H2": {
+      "claim": "M2 (M1 + INT8) is <= 50% of M1's size and faster on CPU, loses <= 1 F1 point vs M1, and still beats M0",
+      "size_ratio": 0.28184997005583134,
+      "latency_m1_ms": 0.9030820001498796,
+      "latency_m2_ms": 2.443632999984402,
+      "latency_change_pct": 170.58816359741922,
+      "f1_drop_points": -0.04229234132259914,
+      "wilcoxon_p_m2_gt_m0": 0.70025634765625,
+      "conditions": {
+        "size_at_most_50pct": true,
+        "faster_than_m1": false,
+        "f1_drop_at_most_1pt": true,
+        "still_better_than_m0": false
+      },
+      "supported": false
+    }
+  },
+  "table2": {
+    "m0": {
+      "accuracy": "73.5 \u00b1 9.3",
+      "precision": "75.1 \u00b1 9.3",
+      "recall": "73.5 \u00b1 9.3",
+      "macro_f1": "73.0 \u00b1 9.6",
+      "exercise_acc": "99.2 \u00b1 0.9",
+      "runs": 15,
+      "params": "7,747",
+      "size (MB)": "0.034",
+      "MACs (M)": "0.46",
+      "latency ms (IQR)": "0.14 (0.06)",
+      "ms/rep @ batch 64": "0.029"
+    },
+    "m1": {
+      "accuracy": "72.1 \u00b1 11.6",
+      "precision": "74.7 \u00b1 12.1",
+      "recall": "72.1 \u00b1 11.6",
+      "macro_f1": "71.3 \u00b1 11.8",
+      "exercise_acc": "97.8 \u00b1 1.9",
+      "runs": 15,
+      "params": "63,683",
+      "size (MB)": "0.259",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "0.90 (0.17)",
+      "ms/rep @ batch 64": "0.380"
+    },
+    "m2_int8": {
+      "accuracy": "72.1 \u00b1 11.6",
+      "precision": "74.6 \u00b1 12.1",
+      "recall": "72.1 \u00b1 11.6",
+      "macro_f1": "71.4 \u00b1 11.7",
+      "exercise_acc": "98.0 \u00b1 1.9",
+      "runs": 15,
+      "params": "63,683",
+      "size (MB)": "0.073",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "2.44 (1.63)",
+      "ms/rep @ batch 64": "0.288"
+    }
+  },
+  "table3": {
+    "m1": {
+      "macro_f1": "71.3 \u00b1 11.8",
+      "accuracy": "72.1 \u00b1 11.6",
+      "params": "63,683",
+      "size (MB)": "0.259",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "0.90 (0.17)",
+      "ms/rep @ batch 64": "0.380"
+    },
+    "m1_shuffled": {
+      "macro_f1": "74.2 \u00b1 8.2",
+      "accuracy": "74.7 \u00b1 8.1",
+      "params": "63,683",
+      "size (MB)": "0.259",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "0.90 (0.17)",
+      "ms/rep @ batch 64": "0.380"
+    },
+    "m1_coords": {
+      "macro_f1": "69.7 \u00b1 10.4",
+      "accuracy": "70.0 \u00b1 10.3",
+      "params": "59,587",
+      "size (MB)": "0.242",
+      "MACs (M)": "3.50",
+      "latency ms (IQR)": "0.89 (0.20)",
+      "ms/rep @ batch 64": "0.378"
+    },
+    "m2_int8": {
+      "macro_f1": "71.4 \u00b1 11.7",
+      "accuracy": "72.1 \u00b1 11.6",
+      "params": "63,683",
+      "size (MB)": "0.073",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "2.44 (1.63)",
+      "ms/rep @ batch 64": "0.288"
+    },
+    "m2_int8_linear_only": {
+      "macro_f1": "71.2 \u00b1 11.9",
+      "accuracy": "72.0 \u00b1 11.6",
+      "params": "63,683",
+      "size (MB)": "0.260",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "1.03 (0.47)",
+      "ms/rep @ batch 64": "0.385"
+    },
+    "m1_prune50": {
+      "macro_f1": "70.0 \u00b1 12.9",
+      "accuracy": "70.7 \u00b1 12.7",
+      "params": "63,683",
+      "size (MB)": "0.259",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "0.91 (0.40)",
+      "ms/rep @ batch 64": "0.380"
+    },
+    "m1_prune50_int8": {
+      "macro_f1": "69.9 \u00b1 13.5",
+      "accuracy": "70.5 \u00b1 13.3",
+      "params": "63,683",
+      "size (MB)": "0.073",
+      "MACs (M)": "3.75",
+      "latency ms (IQR)": "2.44 (1.62)",
+      "ms/rep @ batch 64": "0.290"
+    },
+    "tcn": {
+      "macro_f1": "74.1 \u00b1 8.7",
+      "accuracy": "74.5 \u00b1 8.7",
+      "params": "7,043",
+      "size (MB)": "0.043",
+      "MACs (M)": "0.38",
+      "latency ms (IQR)": "1.00 (0.16)",
+      "ms/rep @ batch 64": "0.142"
+    }
+  },
+  "costs": {
+    "m0": {
+      "params": 7747.0,
+      "size_mb": 0.034253,
+      "macs": 456960.0,
+      "latency_ms_median": 0.1369220001,
+      "latency_ms_iqr": 0.0570232497,
+      "batch64_ms_per_rep": 0.0293416406
+    },
+    "m1": {
+      "params": 63683.0,
+      "size_mb": 0.258815,
+      "macs": 3748032.0,
+      "latency_ms_median": 0.9030820001,
+      "latency_ms_iqr": 0.1733079999,
+      "batch64_ms_per_rep": 0.3799493828
+    },
+    "tcn": {
+      "params": 7043.0,
+      "size_mb": 0.042725,
+      "macs": 384096.0,
+      "latency_ms_median": 0.9969549999,
+      "latency_ms_iqr": 0.1606695001,
+      "batch64_ms_per_rep": 0.1417215547
+    },
+    "m1_coords": {
+      "params": 59587.0,
+      "size_mb": 0.242431,
+      "macs": 3502272.0,
+      "latency_ms_median": 0.8918100002,
+      "latency_ms_iqr": 0.2028814999,
+      "batch64_ms_per_rep": 0.3776578594
+    },
+    "m2_int8": {
+      "params": 63683.0,
+      "size_mb": 0.072947,
+      "macs": 3748032.0,
+      "latency_ms_median": 2.443633,
+      "latency_ms_iqr": 1.62991025,
+      "batch64_ms_per_rep": 0.2881493984
+    },
+    "m2_int8_linear_only": {
+      "params": 63683.0,
+      "size_mb": 0.259635,
+      "macs": 3748032.0,
+      "latency_ms_median": 1.0258665,
+      "latency_ms_iqr": 0.4710760002,
+      "batch64_ms_per_rep": 0.3846017734
+    },
+    "m1_prune50": {
+      "params": 63683.0,
+      "size_mb": 0.258815,
+      "macs": 3748032.0,
+      "latency_ms_median": 0.9116224999,
+      "latency_ms_iqr": 0.3980862498,
+      "batch64_ms_per_rep": 0.38015625
+    },
+    "m1_prune50_int8": {
+      "params": 63683.0,
+      "size_mb": 0.072947,
+      "macs": 3748032.0,
+      "latency_ms_median": 2.4401525,
+      "latency_ms_iqr": 1.6197317499,
+      "batch64_ms_per_rep": 0.2903082344
+    },
+    "m1_shuffled": {
+      "params": 63683.0,
+      "size_mb": 0.258815,
+      "macs": 3748032.0,
+      "latency_ms_median": 0.9030820001,
+      "latency_ms_iqr": 0.1733079999,
+      "batch64_ms_per_rep": 0.3799493828
+    }
+  }
+}
