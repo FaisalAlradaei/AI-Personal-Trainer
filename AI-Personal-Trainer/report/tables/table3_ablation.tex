@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrrrr}
+\toprule
+Variant & Macro-F1 (\%) & $\Delta$ vs M1 & Size (MB) & Lat. (ms) \\
+\midrule
+M1 · LSTM & 68.6 $\pm$ 8.1 & -- & 0.230 & 0.55 \\
+M1, frames shuffled & 72.7 $\pm$ 10.4 & +4.0 & 0.230 & 0.55 \\
+M1, no velocities & 62.3 $\pm$ 14.3 & -6.4 & 0.218 & 0.54 \\
+M2 · LSTM + INT8 & 68.6 $\pm$ 8.4 & -0.0 & 0.066 & 5.02 \\
+M2, INT8 on Linear only & 68.6 $\pm$ 8.1 & +0.0 & 0.231 & 0.72 \\
+M1 + 50% pruning & 68.5 $\pm$ 9.1 & -0.2 & 0.230 & 0.55 \\
+M1 + 50% pruning + INT8 & 67.9 $\pm$ 10.6 & -0.7 & 0.066 & 5.02 \\
+Tiny TCN (extra) & 70.2 $\pm$ 10.9 & +1.6 & 0.022 & 0.76 \\
+\bottomrule
+\end{tabular}
+\caption{Ablations (15 runs each): temporal order, velocity features, and where the efficiency technique is applied. Unstructured pruning keeps dense tensors, so it changes neither size nor latency.}
+\label{tab:ablation}
+\end{table}

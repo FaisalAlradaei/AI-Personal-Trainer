@@ -1,0 +1,277 @@
+{
+  "feature_set": "robust24",
+  "hardware": {
+    "platform": "Windows-11-10.0.26200-SP0",
+    "processor": "Intel64 Family 6 Model 183 Stepping 1, GenuineIntel",
+    "python": "3.12.10",
+    "torch": "2.15.0+cpu",
+    "quant_engine": "onednn",
+    "latency_threads": 1
+  },
+  "selected_configs": {
+    "m0": {
+      "hidden": 64,
+      "dropout": 0.4
+    },
+    "m1": {
+      "hidden": 64,
+      "dropout": 0.4
+    },
+    "tcn": {
+      "channels": 16,
+      "dropout": 0.2
+    }
+  },
+  "runs_per_model": {
+    "m0": 15,
+    "m1": 15,
+    "m1_prune50": 15,
+    "m1_prune50_int8": 15,
+    "m1_shuffled": 15,
+    "m1_subset": 15,
+    "m2_int8": 15,
+    "m2_int8_linear_only": 15,
+    "tcn": 15
+  },
+  "dataset": [
+    {
+      "movement_name": "deep_squat",
+      "subjects": 10,
+      "reps": 200,
+      "correct": 100,
+      "incorrect": 100,
+      "median_frames": 82.0,
+      "min_frames": 56,
+      "max_frames": 179
+    },
+    {
+      "movement_name": "inline_lunge",
+      "subjects": 10,
+      "reps": 200,
+      "correct": 100,
+      "incorrect": 100,
+      "median_frames": 79.5,
+      "min_frames": 53,
+      "max_frames": 150
+    }
+  ],
+  "table2": {
+    "m0": {
+      "acc": [
+        74.66666666666666,
+        9.371626377122647
+      ],
+      "macro_f1": [
+        73.92786757903545,
+        9.458038003741091
+      ],
+      "precision": 78.37878763562486,
+      "recall": 74.66666666666666,
+      "exercise_acc": 99.83333333333334,
+      "params": 5955.0,
+      "size_mb": 0.027085,
+      "macs": 349440.0,
+      "latency_ms_median": 0.1000000047497451,
+      "latency_ms_iqr": 0.002700020559132,
+      "batch64_ms_per_rep": 0.0175648438016651
+    },
+    "m1": {
+      "acc": [
+        69.83333333333334,
+        7.43823775852728
+      ],
+      "macro_f1": [
+        68.64584205942367,
+        8.130034129596265
+      ],
+      "precision": 73.19266214867804,
+      "recall": 69.83333333333334,
+      "exercise_acc": 99.41666666666667,
+      "params": 56515.0,
+      "size_mb": 0.230143,
+      "macs": 3317952.0,
+      "latency_ms_median": 0.5489999894052744,
+      "latency_ms_iqr": 0.034499928005971,
+      "batch64_ms_per_rep": 0.151746874962555
+    },
+    "m2_int8": {
+      "acc": [
+        69.83333333333334,
+        7.674555982192683
+      ],
+      "macro_f1": [
+        68.62741397374737,
+        8.4035966693836
+      ],
+      "precision": 73.22391136513657,
+      "recall": 69.83333333333334,
+      "exercise_acc": 99.33333333333336,
+      "params": 56515.0,
+      "size_mb": 0.065779,
+      "macs": 3317952.0,
+      "latency_ms_median": 5.022149998694658,
+      "latency_ms_iqr": 0.1242249563802033,
+      "batch64_ms_per_rep": 0.2490046872480888
+    },
+    "tcn": {
+      "acc": [
+        71.16666666666666,
+        10.269435696464024
+      ],
+      "macro_f1": [
+        70.20257379532971,
+        10.911159596178313
+      ],
+      "precision": 73.69527351285086,
+      "recall": 71.16666666666666,
+      "exercise_acc": 99.58333333333333,
+      "params": 2051.0,
+      "size_mb": 0.022245,
+      "macs": 103728.0,
+      "latency_ms_median": 0.7607500301674008,
+      "latency_ms_iqr": 0.0657249765936285,
+      "batch64_ms_per_rep": 0.0595742189943848
+    }
+  },
+  "paired_tests": {
+    "m1_vs_m0": {
+      "diff_points": -5.28202551961179,
+      "wins": 2,
+      "ties": 0,
+      "n": 15,
+      "p_two_sided": 0.00262451171875
+    },
+    "m2_int8_vs_m1": {
+      "diff_points": -0.018428085676311934,
+      "wins": 2,
+      "ties": 10,
+      "n": 15,
+      "p_two_sided": 0.6858304344516057
+    },
+    "m2_int8_vs_m0": {
+      "diff_points": -5.3004536052881015,
+      "wins": 3,
+      "ties": 0,
+      "n": 15,
+      "p_two_sided": 0.0067138671875
+    },
+    "m1_shuffled_vs_m1": {
+      "diff_points": 4.0428913732423455,
+      "wins": 12,
+      "ties": 0,
+      "n": 15,
+      "p_two_sided": 0.0301513671875
+    },
+    "m1_vs_m1_subset": {
+      "diff_points": 6.393932072529182,
+      "wins": 9,
+      "ties": 1,
+      "n": 15,
+      "p_two_sided": 0.1094211588192293
+    },
+    "tcn_vs_m1": {
+      "diff_points": 1.5567317359060429,
+      "wins": 9,
+      "ties": 0,
+      "n": 15,
+      "p_two_sided": 0.45428466796875
+    },
+    "tcn_vs_m0": {
+      "diff_points": -3.725293783705747,
+      "wins": 5,
+      "ties": 1,
+      "n": 15,
+      "p_two_sided": 0.09619703646278294
+    }
+  },
+  "hypotheses": {
+    "H1": {
+      "claim": "M1 (LSTM) improves form macro-F1 over M0 (MLP) by >= 5 points",
+      "mean_gain_points": -5.28202551961179,
+      "wilcoxon_p_one_sided": 0.998992919921875,
+      "n_pairs": 15,
+      "supported": false
+    },
+    "H2": {
+      "claim": "M2 (M1 + INT8) is <= 50% of M1's size and faster on CPU, loses <= 1 F1 point vs M1, and still beats M0",
+      "size_ratio": 0.28581794797147864,
+      "latency_m1_ms": 0.5489999894052744,
+      "latency_m2_ms": 5.022149998694658,
+      "latency_change_pct": 814.7814381809184,
+      "f1_drop_points": 0.018428085676311934,
+      "wilcoxon_p_m2_gt_m0": 0.997314453125,
+      "conditions": {
+        "size_at_most_50pct": true,
+        "faster_than_m1": false,
+        "f1_drop_at_most_1pt": true,
+        "still_better_than_m0": false
+      },
+      "supported": false
+    }
+  },
+  "best_epoch_mean": {
+    "m0": 19.533333333333335,
+    "m1": 31.133333333333333,
+    "tcn": 19.933333333333334
+  },
+  "v1_macro_f1": {
+    "m0": "73.0 \u00b1 9.6",
+    "m1": "71.3 \u00b1 11.8",
+    "m2_int8": "71.4 \u00b1 11.7"
+  },
+  "m2_confusion_sum": [
+    [
+      387,
+      213
+    ],
+    [
+      149,
+      451
+    ]
+  ],
+  "per_subject_f1": {
+    "m0": {
+      "1": 71.3,
+      "2": 97.5,
+      "3": 70.3,
+      "4": 79.3,
+      "5": 56.1,
+      "6": 59.6,
+      "7": 56.8,
+      "8": 80.1,
+      "9": 71.3,
+      "10": 95.0
+    },
+    "m1": {
+      "1": 69.2,
+      "2": 88.2,
+      "3": 61.9,
+      "4": 77.7,
+      "5": 45.0,
+      "6": 64.3,
+      "7": 50.6,
+      "8": 61.0,
+      "9": 65.9,
+      "10": 95.8
+    },
+    "m2_int8": {
+      "1": 69.2,
+      "2": 87.3,
+      "3": 61.9,
+      "4": 77.7,
+      "5": 46.3,
+      "6": 62.5,
+      "7": 52.8,
+      "8": 60.2,
+      "9": 65.9,
+      "10": 95.8
+    }
+  },
+  "m2_accuracy_by_movement_label": {
+    "m01_correct": 65.7,
+    "m01_incorrect": 78.0,
+    "m03_correct": 63.3,
+    "m03_incorrect": 72.3
+  },
+  "deploy_check": "deploy feature_set=robust24  n_features=24  val subjects=[1, 8]\n\n1) UI-PRMD held-out reps through the app path (mean P(incorrect), [min..max], accuracy):\n  int8  m01 correct   n=20  P=0.24 [0.15..0.32]\n  int8  m01 incorrect n=20  P=0.75 [0.14..0.95]\n  int8  m03 correct   n=20  P=0.18 [0.13..0.87]\n  int8  m03 incorrect n=20  P=0.59 [0.13..0.89]\n  int8: form accuracy 0.82, exercise accuracy 1.00\n  float m01 correct   n=20  P=0.24 [0.15..0.32]\n  float m01 incorrect n=20  P=0.75 [0.14..0.95]\n  float m03 correct   n=20  P=0.18 [0.13..0.86]\n  float m03 incorrect n=20  P=0.59 [0.13..0.89]\n  float: form accuracy 0.82, exercise accuracy 1.00\n\n1b) Same reps cut like the live counter (start knee<145, end knee>155), and with standing frames added back:\n  full         n=70  m01 cor 0.24 | m01 inc 0.75 | m03 cor 0.18 | m03 inc 0.57 | acc 0.84\n  counter_cut  n=70  m01 cor 0.17 | m01 inc 0.61 | m03 cor 0.14 | m03 inc 0.47 | acc 0.80\n  cut_plus_pad n=70  m01 cor 0.24 | m01 inc 0.76 | m03 cor 0.18 | m03 inc 0.51 | acc 0.83\n\n2) Live webcam reps (P(incorrect) int8 / float, exercise):\n  20261209_192718/rep_001: frames= 15  int8 0.954 squat | float 0.953 squat\n  20261209_192718/rep_002: frames= 10  int8 0.955 squat | float 0.955 squat\n  20261209_192718/rep_003: frames= 12  int8 0.947 squat | float 0.947 squat\n  20261209_192718/rep_004: frames= 12  int8 0.931 squat | float 0.930 squat\n  20261209_192718/rep_005: frames= 11  int8 0.942 squat | float 0.941 squat\n  20261209_192718/rep_006: frames= 11  int8 0.955 squat | float 0.955 squat\n  20261209_192718/rep_007: frames= 20  int8 0.937 squat | float 0.938 squat\n  20261209_192718/rep_008: frames= 21  int8 0.953 squat | float 0.953 squat\n  20261209_192718/rep_009: frames= 21  int8 0.954 squat | float 0.954 squat\n  20261209_192718/rep_010: frames= 13  int8 0.954 squat | float 0.955 squat\n  20261209_192718/rep_011: frames= 13  int8 0.954 squat | float 0.955 squat\n  20261209_192718/rep_012: frames= 10  int8 0.954 squat | float 0.954 squat\n  20261209_192718/rep_013: frames= 12  int8 0.953 squat | float 0.954 squat\n  20261209_192718/rep_014: frames= 11  int8 0.954 squat | float 0.954 squat\n  20261209_192718/rep_015: frames= 10  int8 0.954 squat | float 0.954 squat\n  20261209_192718/rep_016: frames= 19  int8 0.952 squat | float 0.952 squat\n  20261210_205930/rep_001: frames= 20  int8 0.954 squat | float 0.954 squat\n  20261210_205930/rep_002: frames= 16  int8 0.954 squat | float 0.954 squat\n  20261210_205930/rep_003: frames= 15  int8 0.954 squat | float 0.953 squat\n  20261210_205930/rep_004: frames= 27  int8 0.954 squat | float 0.954 squat\n  20261210_205930/rep_005: frames= 15  int8 0.954 squat | float 0.954 squat\n  20261210_205930/rep_006: frames= 14  int8 0.954 squat | float 0.954 squat\n  20261210_205930/rep_007: frames= 72  int8 0.948 squat | float 0.948 squat\n  20261210_205930/rep_008: frames= 29  int8 0.956 squat | float 0.956 squat\n  20261210_210127/rep_001: frames= 23  int8 0.953 squat | float 0.954 squat\n  20261210_210127/rep_002: frames=101  int8 0.952 squat | float 0.952 squat\n  20261210_210127/rep_003: frames= 17  int8 0.951 squat | float 0.950 squat\n  20261210_210127/rep_004: frames= 14  int8 0.953 squat | float 0.953 squat\n  20261210_210127/rep_005: frames= 17  int8 0.953 squat | float 0.953 squat\n  20261210_210127/rep_006: frames= 25  int8 0.933 lunge | float 0.933 lunge\n  20261210_210127/rep_007: frames= 25  int8 0.952 squat | float 0.952 squat\n  20261210_210314/rep_001: frames= 12  int8 0.954 squat | float 0.954 squat\n  20261210_210314/rep_002: frames= 24  int8 0.951 squat | float 0.951 squat\n  20261210_210314/rep_003: frames= 21  int8 0.952 squat | float 0.952 squat\n  20261210_213137/rep_001: frames= 14  int8 0.954 squat | float 0.954 squat\n  20261210_213137/rep_002: frames= 17  int8 0.954 squat | float 0.954 squat\n  20261210_213137/rep_003: frames= 14  int8 0.955 squat | float 0.955 squat\n  20261210_213137/rep_004: frames= 18  int8 0.955 squat | float 0.954 squat\n  20261210_213137/rep_005: frames= 10  int8 0.951 squat | float 0.951 squat\n  20261210_213137/rep_006: frames= 12  int8 0.952 squat | float 0.951 squat\n  20261210_213137/rep_007: frames= 25  int8 0.954 squat | float 0.954 squat\n  20261210_213137/rep_008: frames= 21  int8 0.951 squat | float 0.951 squat\n  20261210_213137/rep_009: frames= 15  int8 0.954 squat | float 0.955 squat\n  20261210_213137/rep_010: frames= 14  int8 0.953 squat | float 0.954 squat"
+}

@@ -108,6 +108,7 @@ def test_session_end_to_end():
 def test_session_warns_when_pose_lost():
     W, V = to_mediapipe(squat_sequence(1))
     V[:, 25] = 0.1  # left knee not visible
+    V[:, 28] = 0.1  # and right ankle not visible -> neither side complete
     st = WorkoutSession().process_frame(W[0], V[0])
     assert not st["ok"] and "Pose not detected" in st["warning"]
 
@@ -149,3 +150,17 @@ def test_robust_measures_separate_squat_and_lunge_stance():
     i = FEATURE_SETS["robust24"]["names"].index("stance_gap")
     assert rep_features_set(lunge, feature_set="robust24")[:, i].mean() > \
         rep_features_set(P, feature_set="robust24")[:, i].mean() + 0.5
+
+
+def test_side_view_one_visible_side_is_enough():
+    import numpy as np
+    from src.application.session import WorkoutSession
+    s = WorkoutSession(predictor=None, mode="auto")
+    vis = np.ones(33)
+    vis[[12, 24, 26, 28]] = 0.1          # right side hidden (side-on camera)
+    assert s._pose_reliable(vis)
+    vis[25] = 0.1                        # now left knee hidden too -> reject
+    assert not s._pose_reliable(vis)
+    p = WorkoutSession(predictor=None, mode="pushup")
+    v2 = np.ones(33); v2[12] = 0.1
+    assert not p._pose_reliable(v2)      # push-up rule unchanged

@@ -1,0 +1,84 @@
+% =====================================================================================
+% Section skeleton for the course ACL template (Overleaf: copy the course project,
+% upload the folder report/ into it, then paste this into the body of acl_latex.tex).
+% Headings, tables and figures only. The TEAM writes every paragraph (AI text <= 25%).
+% Facts and numbers for each section: report/FACT_SHEET.md
+% Packages needed in the preamble:  \usepackage{booktabs} \usepackage{graphicx}
+% =====================================================================================
+
+% ---------- title block (in the template's \title / \author)
+% \title{Does Temporal Modelling Help Tiny Models Judge Exercise Form?}
+% \author{Name 1 (ID) \and Name 2 (ID) \and Name 3 (ID) \\ Group X \\
+%   Supervisor: Dr Naila Marir, Effat College of Engineering \\
+%   Code: \url{https://github.com/FaisalAlradaei/AI-Personal-Trainer} \\
+%   Video: \url{YOUR_YOUTUBE_LINK}}
+
+\begin{abstract}
+% 150--250 words: problem, method, best result WITH its cost (params, size, latency). See FACT_SHEET.md.
+\end{abstract}
+
+\section{Introduction}
+% problem + why tiny; research question; H1 and H2 (exact wording in FACT_SHEET.md); 3 contributions as bullets
+\begin{itemize}
+  \item % contribution 1
+  \item % contribution 2
+  \item % contribution 3
+\end{itemize}
+
+\section{Related Work}
+% 6--10 papers grouped by idea (see FACT_SHEET.md), end with the gap.
+% cite like: \citet{vakanski2018uiprmd}, \citep{fieraru2021aifit}
+
+\section{Data}
+% source + link, size, classes, split, preprocessing; cite Table~\ref{tab:data}
+\input{tables/table1_dataset}
+
+\section{Methodology}
+% M0, M1, M2 (+ TCN extra), training setup, hardware, seeds; cite Figure~\ref{fig:arch}
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig1_architecture.pdf}
+  \caption{Live pipeline and M2. Each counted repetition is resampled to 60 frames of 24 skeleton-robust
+  features and classified by the LSTM (M1), quantised to INT8 for deployment (M2).}
+  \label{fig:arch}
+\end{figure*}
+
+\section{Results and Discussion}
+% Table 2 = main result; then ablation; then curves/confusion; error analysis; H1/H2 verdicts; v1->v2; webcam pilot
+\input{tables/table2_main}
+\input{tables/table3_ablation}
+
+\begin{figure*}[t]
+  \centering
+  \includegraphics[width=\textwidth]{figures/fig2_curves_confusion.pdf}
+  \caption{Training and validation loss (fold 0, seed 0) for M0 and M1, and the confusion matrix of M2 summed
+  over all 15 test runs.}
+  \label{fig:curves}
+\end{figure*}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig3_quality_vs_latency.pdf}
+  \caption{Form macro-F1 (mean $\pm$ std, 15 runs) against CPU latency per repetition (batch 1).}
+  \label{fig:tradeoff}
+\end{figure}
+
+\begin{figure}[t]
+  \centering
+  \includegraphics[width=\columnwidth]{figures/fig5_per_subject.pdf}
+  \caption{Form macro-F1 per test subject (all seeds pooled).}
+  \label{fig:subjects}
+\end{figure}
+
+\input{tables/table4_iterations}
+
+\section{Conclusion and Future Work}
+% main finding in 2 lines; limitations; next steps
+
+\section*{Individual Contributions}
+% one line per member, by name (checked against GitHub commits)
+
+\section*{AI-Use Statement}
+% which AI tools, for what, which parts; AI content <= 25% (template in FACT_SHEET.md)
+
+% \bibliography{references}   % the ACL template already has \bibliography{custom}: rename or merge the .bib

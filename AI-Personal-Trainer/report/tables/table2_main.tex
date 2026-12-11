@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering
+\small
+\begin{tabular}{lrrrrrr}
+\toprule
+Model & Acc. (\%) & Macro-F1 (\%) & Params & Size (MB) & Lat. b=1 (ms) & ms/rep b=64 \\
+\midrule
+M0 -- MLP (frame) & 74.7 $\pm$ 9.4 & 73.9 $\pm$ 9.5 & 5,955 & 0.027 & 0.10 & 0.018 \\
+M1 -- LSTM & 69.8 $\pm$ 7.4 & 68.6 $\pm$ 8.1 & 56,515 & 0.230 & 0.55 & 0.152 \\
+M2 -- LSTM + INT8 & 69.8 $\pm$ 7.7 & 68.6 $\pm$ 8.4 & 56,515 & 0.066 & 5.02 & 0.249 \\
+\bottomrule
+\end{tabular}
+\caption{Form classification on held-out subjects (mean $\pm$ std over 5 subject-grouped folds $\times$ 3 seeds = 15 runs) and cost of classifying one 60-frame repetition on a laptop CPU (1 thread, median of 2{,}000 interleaved calls). Exercise recognition: 99.3--99.8\% for all three.}
+\label{tab:main}
+\end{table*}

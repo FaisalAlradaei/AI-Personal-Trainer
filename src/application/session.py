@@ -13,6 +13,10 @@ from .repetition_counter import LOWER_BODY, PUSH_UP, RepetitionCounter
 
 KEY_JOINTS = [11, 12, 23, 24, 25, 26, 27, 28]  # MediaPipe: shoulders, hips, knees, ankles
 KEY_JOINTS_PUSHUP = [11, 12, 13, 14, 15, 16, 23, 24, 27, 28]
+# Side-on view: the far side of the body is hidden, so MediaPipe gives it low visibility even though
+# its 3D world estimate is still usable. For squats/lunges one fully visible side is enough.
+SIDE_LEFT = [11, 23, 25, 27]   # left shoulder, hip, knee, ankle
+SIDE_RIGHT = [12, 24, 26, 28]  # right shoulder, hip, knee, ankle
 
 
 @dataclass
@@ -47,8 +51,7 @@ class WorkoutSession:
         Returns a status dict for the UI."""
         i = self.frame_idx
         self.frame_idx += 1
-        keys = KEY_JOINTS_PUSHUP if self.mode == "pushup" else KEY_JOINTS
-        if world33 is None or visibility33 is None or np.min(np.asarray(visibility33)[keys]) < self.vis_threshold:
+        if world33 is None or visibility33 is None or not self._pose_reliable(np.asarray(visibility33)):
             self._bad += 1
             if self._bad >= self.lost_frames_reset:
                 self.counter.reset_tracking()
@@ -70,6 +73,13 @@ class WorkoutSession:
                 self.partial_reps += 1
         return dict(ok=True, phase=self.counter.phase, count=self.counter.count, angle=angle,
                     warning=None, new_rep=new_rep, partial=ev is not None and not ev.valid)
+
+    def _pose_reliable(self, vis):
+        if self.mode == "pushup":
+            return np.min(vis[KEY_JOINTS_PUSHUP]) >= self.vis_threshold
+        return (np.min(vis[KEY_JOINTS]) >= self.vis_threshold
+                or np.min(vis[SIDE_LEFT]) >= self.vis_threshold
+                or np.min(vis[SIDE_RIGHT]) >= self.vis_threshold)
 
     def _finish_rep(self, rep, frontal_view):
         n = len(self.reps) + 1

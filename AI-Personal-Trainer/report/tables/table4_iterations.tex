@@ -1,0 +1,15 @@
+\begin{table}[t]
+\centering
+\small
+\begin{tabular}{lrr}
+\toprule
+Model & v1: 52 features & v2: 24 robust features \\
+\midrule
+M0 · MLP (frame) & 73.0 $\pm$ 9.6 & 73.9 $\pm$ 9.5 \\
+M1 · LSTM & 71.3 $\pm$ 11.8 & 68.6 $\pm$ 8.1 \\
+M2 · LSTM + INT8 & 71.4 $\pm$ 11.7 & 68.6 $\pm$ 8.4 \\
+\bottomrule
+\end{tabular}
+\caption{Macro-F1 (\%) of the two feature sets on UI-PRMD (same folds and seeds). v1 used raw joint coordinates; v2 replaced them after live webcam tests (Section~5).}
+\label{tab:iter}
+\end{table}
