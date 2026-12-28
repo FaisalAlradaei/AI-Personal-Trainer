@@ -1,0 +1,68 @@
+{
+  "m1_small_config": {
+    "hidden": 16,
+    "layers": 2,
+    "dropout": 0.2
+  },
+  "macro_f1": {
+    "m1_shuffled_static": {
+      "mean": 66.87,
+      "std": 11.51
+    },
+    "m1_small": {
+      "mean": 66.31,
+      "std": 8.21
+    },
+    "m1_small_int8": {
+      "mean": 66.64,
+      "std": 7.75
+    },
+    "m1_subset": {
+      "mean": 62.25,
+      "std": 14.26
+    }
+  },
+  "params": {
+    "m1_shuffled_static": 53443,
+    "m1_small": 4915,
+    "m1_small_int8": 4915,
+    "m1_subset": 53443
+  },
+  "latency_ms_b1": {
+    "m0": 0.08,
+    "m1": 0.436,
+    "m2": 4.026,
+    "m1_small": 0.257,
+    "m1_small_int8": 3.772
+  },
+  "size_mb": {
+    "m0": 0.0271,
+    "m1": 0.2301,
+    "m2": 0.0658,
+    "m1_small": 0.0237,
+    "m1_small_int8": 0.0118
+  },
+  "pipeline": {
+    "pose_ms_per_frame_median": 21.654099982697517,
+    "pose_frames_timed": 275,
+    "max_fps_pose_only": 46.18063095667978,
+    "features_ms_per_rep_median": 0.4545999981928617,
+    "m0_ms_per_rep_median": 0.14945000293664634,
+    "m2_ms_per_rep_median": 4.139800003031269,
+    "video": "Downloads/7426039-hd_1280_720_30fps.mp4 (Pexels, 1280x720, 30 fps)"
+  },
+  "webcam": {
+    "n_reps": 44,
+    "frames_median": 15.0,
+    "m0_p_incorrect_range": [
+      0.4809855818748474,
+      0.589483380317688
+    ],
+    "m2_p_incorrect_range": [
+      0.9307901263237,
+      0.956437349319458
+    ],
+    "m0_squat_count": 44,
+    "m2_squat_count": 43
+  }
+}

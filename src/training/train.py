@@ -65,7 +65,7 @@ class Normalizer:
 def select_features(X, model_name, subset):
     """Feature ablation: keep only the first `subset` features (robust24: the 12 static measures,
     i.e. no velocities; full52: the 36 coordinates)."""
-    return X[..., :subset] if model_name in ("m1_subset", "m1_coords") else X
+    return X[..., :subset] if model_name in ("m1_subset", "m1_coords", "m1_shuffled_static") else X
 
 
 def set_seed(seed):

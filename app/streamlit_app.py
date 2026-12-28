@@ -1,7 +1,7 @@
 """AI Personal Trainer — Streamlit app.   Run from the repo root:  streamlit run app/streamlit_app.py
 
 Pages: Home · Live workout (webcam or uploaded video) · Workout summary · Model comparison.
-Form classification comes from the TRAINED model (models/deploy/), run as M2 (LSTM + INT8).
+Form classification comes from the TRAINED model (models/deploy/), run as M0 (frame MLP): best CV macro-F1 and fastest.
 """
 import json
 import os
@@ -40,7 +40,7 @@ st.markdown("""
 def load_predictor():
     try:
         from src.application.live_prediction import LivePredictor
-        return LivePredictor("models/deploy", quantize=True), None
+        return LivePredictor("models/deploy", model="m0"), None
     except Exception as e:  # model not trained / not downloaded yet
         return None, f"{type(e).__name__}: {e}"
 
